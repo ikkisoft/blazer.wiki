@@ -3,6 +3,6 @@
 ***
 
 
-## 1. Usage
-## 2. Frequently asked questions (FAQ) 
-## 3. Videos
+## 1. [Usage](https://github.com/ikkisoft/blazer/wiki/Usage)
+## 2. [Frequently asked questions (FAQ)](https://github.com/ikkisoft/blazer/wiki/FAQ) 
+## 3. [Videos](https://github.com/ikkisoft/blazer/wiki/Videos)
