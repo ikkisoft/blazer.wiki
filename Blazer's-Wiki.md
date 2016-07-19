@@ -1,4 +1,4 @@
-# Blazer Documentation ![Blazer Logo](http://i.imgur.com/SSTc20K.png "Blazer Logo")
+# Documentation ![Blazer Logo](http://i.imgur.com/SSTc20K.png "Blazer Logo")
 
 ***
 
