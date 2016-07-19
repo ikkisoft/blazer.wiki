@@ -4,11 +4,11 @@
 
 ***
 
-Q: Using Burp with Blazer, I get the following exception :
+**Q: Using Burp with Blazer, I get the following exception**
 
 `Exception in thread "Thread-54" java.lang.NoSuchMethodError: flex.messaging.io.amf.client.AMFConnection.setProxy(Ljava/net/Proxy;)V`
 
-A: To fix this issue, change the order of the JARs in your classpath. See [How To Start](https://github.com/ikkisoft/blazer/wiki/Usage#how-to-start) for more details.
+**A:** To fix this issue, change the order of the JARs in your classpath. See [How To Start](https://github.com/ikkisoft/blazer/wiki/Usage#how-to-start) for more details.
 
 The reason for this exception is the following: Burp Free (1.4.01) and old versions of Burp Pro include an outdated version of the Adobe Flex libraries. If you include the Burp's JAR first, it is going to override the newest Adobe Flex classes which are already embedded within Blazer. In future, I expect all versions of Burp to include the newest Flex libraries. As for now, inverting the JARs should fix the problem.
 
@@ -16,7 +16,7 @@ The reason for this exception is the following: Burp Free (1.4.01) and old versi
 
 **Q: Blazer is a "gray-box" testing tool. What does it mean?**
 
-A**:** The source code or the portable code (bytecode) for the application under scrutiny should be available. During vulnerability research analysis, this is a realistic assumption as the tester has usually full control over the testing environment.
+**A:** The source code or the portable code (bytecode) for the application under scrutiny should be available. During vulnerability research analysis, this is a realistic assumption as the tester has usually full control over the testing environment.
 
 ***
 
